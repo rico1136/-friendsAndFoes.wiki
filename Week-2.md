@@ -10,7 +10,9 @@ I want to leave a message/comment,
 So the person can see what i wrote.
 
 ## 3
-When i 
+When i have a message/comment,
+I want to have a notification,
+So i can quickly react to the person i like.
 
 # Sitemap
 
