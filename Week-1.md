@@ -37,4 +37,5 @@ Registering
 # User journeys
 
 # Moodboard/branding
+[Moodboard](https://nl.pinterest.com/ricozethof/gamers/)
 
