@@ -38,4 +38,4 @@ Registering
 
 # Moodboard/branding
 [Moodboard](https://nl.pinterest.com/ricozethof/gamers/)
-
+![Branding](https://raw.githubusercontent.com/rico1136/-friendsAndFoes/master/Wiki/Branding.png)
