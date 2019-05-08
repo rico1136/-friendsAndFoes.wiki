@@ -15,5 +15,7 @@ I want to have a notification,
 So i can quickly react to the person i like.
 
 # Sitemap
+![Sitemap](https://raw.githubusercontent.com/rico1136/-friendsAndFoes/master/Wiki/Sitemap.png)
 
 # Wireframes
+![Wireframes](https://raw.githubusercontent.com/rico1136/-friendsAndFoes/master/Wiki/Wireframes.png)
