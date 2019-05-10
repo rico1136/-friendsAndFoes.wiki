@@ -16,10 +16,9 @@ To look for patterns I looked at a few of the most known dating sites.
 * Looking for an event to get to meet same minded people
 
 # User search
-* Man looking for man
-* Women looking for Women
-* Man looking for Women
-* Women looking for man
+* Man looking for man/woman
+* Women looking for man/Women
+* Gamer(Genderless) looking for man/woman
 
 # User actions
 Registering
