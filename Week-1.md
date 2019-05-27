@@ -32,8 +32,6 @@ To make yourself big and competitive you need to stand out of the other thousand
 # Playful user interactions
 * Leaving messages
 
-# User journeys
-
 # Moodboard/branding
 [Moodboard](https://nl.pinterest.com/ricozethof/gamers/)
 ![Branding](https://raw.githubusercontent.com/rico1136/-friendsAndFoes/master/Wiki/Branding.png)
