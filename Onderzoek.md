@@ -36,3 +36,20 @@ To make yourself big and competitive you need to stand out of the other thousand
 
 ## Moodboard/branding
 [Moodboard](https://nl.pinterest.com/ricozethof/gamers/)
+
+## Requirements List
+### Must have:
+* Register
+* Find match list
+* Login
+* Match through game choices
+
+### Should have:
+* % match calculated by the system
+* Your matches
+
+### Could have:
+* Notifications
+
+### Won't have:
+* Chat
