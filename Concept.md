@@ -32,3 +32,10 @@ So people can see which games i like.
 
 ## Wireframes
 ![Wireframes](https://raw.githubusercontent.com/rico1136/-friendsAndFoes/master/Wiki/Wireframes.png)
+
+## Color choices
+![Wireframes](https://raw.githubusercontent.com/rico1136/-friendsAndFoes/master/Wiki/ColorChoices.png)
+
+## First design
+![Wireframes](https://raw.githubusercontent.com/rico1136/-friendsAndFoes/master/Wiki/firstidea.png)
+
