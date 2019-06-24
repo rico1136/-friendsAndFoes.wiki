@@ -22,5 +22,12 @@ Where brackets shines is the simple to use live editor. You can open a browser w
 Sublime text shines if you know how to use it. You can edit literally everything on it. The only problem with this is that you have to know how to use it.
 `Key bindings, menus, snippets, macros, completions and more - just about everything in Sublime Text is customizable with simple JSON files. This system gives you flexibility as settings can be specified on a per-file type and per-project basis.`
 
+## Plugins
+* Github
+* .Env
+* NodeJs
+* Ejs
+* Express
+
 ## Conclusion
-After using sublime last year and brackets the first half of this year I will try to use PhpStorm for something other then WordPress. With the many plugins I will be able to try and make it my own for this project. 
+After using sublime last year and brackets the first half of this year I will try to use PhpStorm for something other then WordPress. With use of the different plugins I have made it my own and can use it for something other then WordPress.
