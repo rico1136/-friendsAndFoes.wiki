@@ -31,15 +31,15 @@ I will use Git terminal for most of my commits and will use Sourcetree to keep t
 I will give you a quick guide how to commit to a branch via Git terminal.
 
 1. Go to your repo
-2. Pull the latest files
-$ Git pull
-3. Check if there are changes in the cload
-$ Git status
-4. Go to your branch
-$ Git checkout branch
-5. Stage all unchanged files
-$ Git add .
-6. Commit all staged file with a message
-$ Git commit -m 'Commit message'
-7. Push the commit
-$ Git push
+2. Pull the latest files  
+`Git pull`
+3. Check if there are changes in the cloud  
+`Git status`
+4. Go to your branch  
+`Git checkout branch`
+5. Stage all unchanged files  
+`Git add .`
+6. Commit all staged file with a message  
+`Git commit -m 'Commit message'`
+7. Push the commit  
+`Git push`
