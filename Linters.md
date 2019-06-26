@@ -44,4 +44,4 @@ The fully configurable linter. It is relatively new and you almost have to make 
 
 
 ## Conclusion
-
+With 7 million downloads weekly I will use ESLint as a linter for this project. It is best to get started with this linter as soon as possible because it has so much utility. For this project I will use some configurations from: [ESLint standard](https://github.com/standard/eslint-config-standard). Because I don't have the knowledge or the time to start writing my own rules. Also this has the full support of ES6 which i want to use for this project.
